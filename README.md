@@ -104,25 +104,6 @@ The app will be running at `http://localhost:5000`.
 
 ---
 
-## 📂 Project Structure
-
-```
-Memories/
-├── backend/
-│   ├── config/          # Database connection
-│   ├── controllers/     # Route logic (auth, memories)
-│   ├── middleware/      # Auth guard, file upload handling
-│   ├── models/          # Mongoose schemas (User, Memory)
-│   ├── public/          # Frontend CSS & JS
-│   ├── routes/          # API routes
-│   ├── views/           # EJS templates (login, register, dashboard, timeline, add-memory)
-│   └── server.js        # App entry point
-├── screenshots/         # App screenshots for this README
-└── README.md
-```
-
----
-
 ## 🎯 What I Learned
 
 Working on this project helped me practice:
